@@ -2,14 +2,14 @@
 
 Incoming **Computer Engineering** student (completing my **A.S in Computer Science**, 4.0 GPA) focused on **low-level systems, embedded hardware, and high-performance software**.
 
-* **Languages:** 'C++' ⋅ 'Python' ⋅ 'C#' ⋅ 'Java'
-* **Tools & Environments:** 'Git' ⋅ 'GitHub' ⋅ '.NET / Harmony' ⋅ 'dnSpy' ⋅ 'Visual Studio' ⋅ 'VS Code'
+* **Languages:** `C++` ⋅ `Python` ⋅ `C#` ⋅ `Java`
+* **Tools & Environments:** `Git` ⋅ `GitHub` ⋅ `.NET / Harmony` ⋅ `dnSpy` ⋅ `Visual Studio` ⋅ `VS Code`
 
 ### Featured Projects:
 |Name|About|
 |-|-|
-|[MyBoplMods](https://github.com/maxgamertyper/MyBoplMods)| A list of my Bopl mods :grin:|
-|[Pyhoot](https://github.com/maxgamertyper/pyhoot)|A Kahoot! library for interacting with its api|
+|[MyBoplMods](https://github.com/maxgamertyper/MyBoplMods)| A list of my Bopl mods :grin: (160K+ downloads)|
+|[Pyhoot](https://github.com/maxgamertyper/pyhoot)|A Kahoot! library for interacting with its api (30K+ downloads)|
 |[Image Codec (QDC)](https://github.com/maxgamertyper/Image-Compression-QDC)| A custom image codec that spatially compresses an image!|
 |[Sushi](https://github.com/maxgamertyper/C4GMinesCybersecurity) | A Chrome extension aimed at scanning emails for phishing scams. Made for C4G@CSMines|
 |[VoidBound](https://github.com/maxgamertyper/VoidBound) | A simple event-based terminal game written in C++ with tons of customization and its own file format|
@@ -19,7 +19,6 @@ Incoming **Computer Engineering** student (completing my **A.S in Computer Scien
 ### About me
 * I'm Max 
 * I'm Male
-* I know Python, C#, Java, basic C++, and a tiny bit of HTML, CSS, and JS
 * I want to fully learn web development *never thought I'd say that* (still partially true but I still like backend more)
 
 ### what I'm working on
