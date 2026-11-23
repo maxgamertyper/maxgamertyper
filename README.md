@@ -1,30 +1,32 @@
-### Hi there! I'm Max. I do stuff
-![Maxgamertyper's github stats](https://github-readme-stats-sigma-five.vercel.app/api?username=maxgamertyper&theme=tokyonight)
+### Hi there! I'm Max 👋
 
-![Top Langs](https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=maxgamertyper&theme=tokyonight)
+Incoming **Computer Engineering** student (completing my **A.S in Computer Science**, 4.0 GPA) focused on **low-level systems, embedded hardware, and high-performance software**.
 
-### Top Projects:
+* **Languages:** 'C++' ⋅ 'Python' ⋅ 'C#' ⋅ 'Java'
+* **Tools & Environments:** 'Git' ⋅ 'GitHub' ⋅ '.NET / Harmony' ⋅ 'dnSpy' ⋅ 'Visual Studio' ⋅ 'VS Code'
+
+### Featured Projects:
 |Name|About|
 |-|-|
-|[Pyhoot](https://github.com/maxgamertyper/pyhoot)|A Kahoot! library for interacting with its api|
 |[MyBoplMods](https://github.com/maxgamertyper/MyBoplMods)| A list of my Bopl mods :grin:|
+|[Pyhoot](https://github.com/maxgamertyper/pyhoot)|A Kahoot! library for interacting with its api|
+|[Image Codec (QDC)](https://github.com/maxgamertyper/Image-Compression-QDC)| A custom image codec that spatially compresses an image!|
 |[Sushi](https://github.com/maxgamertyper/C4GMinesCybersecurity) | A Chrome extension aimed at scanning emails for phishing scams. Made for C4G@CSMines|
+|[VoidBound](https://github.com/maxgamertyper/VoidBound) | A simple event-based terminal game written in C++ with tons of customization and its own file format|
 |[ImageToUnicodeV2](https://github.com/maxgamertyper/ImageToUnicodeV2) | A cool rewrite of my original image to Unicode converter, made more efficient and in Java!|
 
 
 ### About me
 * I'm Max 
-* I'm 17 years old
 * I'm Male
 * I know Python, C#, Java, basic C++, and a tiny bit of HTML, CSS, and JS
 * I want to fully learn web development *never thought I'd say that* (still partially true but I still like backend more)
 
 ### what I'm working on
 * Image Codec (derived from the image to equations)
-* SAT study time :C
+* scary school and college stuff
 
 ### future project ideas (in order of priority)
-* Finish my C++ project for class
 * Finish my image codec (encoding and decoding left, and some refactoring and optimizations but idk)
 * I kind of want to make an OS for a microprocessor like a scheduler, file system, drivers, etc.
 * maybe buy a domain and host a site and api because that'd be cool
