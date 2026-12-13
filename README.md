@@ -1,47 +1,29 @@
 ### Hi there! I'm Max 👋
 
-Incoming **Computer Engineering** student (completing my **A.S in Computer Science**, 4.0 GPA) focused on **low-level systems, embedded hardware, and high-performance software**.
+Incoming **Computer Engineering** student (completing my **A.S. in Computer Science**, **4.0 GPA**) focused on **computer architecture, hardware/embedded systems, low-level software, and reverse engineering**.
+
+Open to **internships, entry-level roles, and interesting projects** in **computer architecture**, **hardware & embedded engineering**, **low-level systems/tooling**, and **reverse engineering** (formats, protocols, interfaces, and analysis tools).  
+**Reach me:** [maxa5302@gmail.com](mailto:maxa5302@gmail.com)
 
 * **Languages:** `C++` ⋅ `Python` ⋅ `C#` ⋅ `Java`
-* **Tools & Environments:** `Git` ⋅ `GitHub` ⋅ `.NET / Harmony` ⋅ `dnSpy` ⋅ `Visual Studio` ⋅ `VS Code`
+* **Tools & Environments:** `Git` ⋅ `GitHub` ⋅ `.NET / Harmony` ⋅ `dnSpy` ⋅ `Visual Studio` ⋅ `VS Code` ⋅ `Linux` ⋅ `Docker`
 
-### Featured Projects:
-|Name|About|
-|-|-|
-|[MyBoplMods](https://github.com/maxgamertyper/MyBoplMods)| A list of my Bopl mods :grin: (160K+ downloads)|
-|[Pyhoot](https://github.com/maxgamertyper/pyhoot)|A Kahoot! library for interacting with its api (30K+ downloads)|
-|[Image Codec (QDC)](https://github.com/maxgamertyper/Image-Compression-QDC)| A custom image codec that spatially compresses an image!|
-|[Sushi](https://github.com/maxgamertyper/C4GMinesCybersecurity) | A Chrome extension aimed at scanning emails for phishing scams. Made for C4G@CSMines|
-|[VoidBound](https://github.com/maxgamertyper/VoidBound) | A simple event-based terminal game written in C++ with tons of customization and its own file format|
-|[ImageToUnicodeV2](https://github.com/maxgamertyper/ImageToUnicodeV2) | A cool rewrite of my original image to Unicode converter, made more efficient and in Java!|
+### Featured Projects
 
+| Name | About | 
+| :--- | :--- |
+| [MyBoplMods](https://github.com/maxgamertyper/MyBoplMods) | Collection of *Bopl Battle* mods with **160K+ downloads**, built with `.NET / Harmony` and reverse engineering. (`C#`) |
+| [Pyhoot](https://github.com/maxgamertyper/pyhoot) | Python library for interacting with the Kahoot! API (**30K+ downloads**). (`Python`) |
+| [Image Codec (QDC)](https://github.com/maxgamertyper/Image-Compression-QDC) | Custom image codec that compresses images using spatial analysis (similar to RLE) (`Java`) |
+| [Sushi](https://github.com/maxgamertyper/C4GMinesCybersecurity) | Chrome extension for scanning emails for phishing indicators (built for C4G@CSMines). (`Python`, `Javascript`) |
+| [VoidBound](https://github.com/maxgamertyper/VoidBound) | Event-based C++ terminal game with custom configuration/file formats. (`C++`) |
+| [ChessDB](https://github.com/maxgamertyper/chessDB) | Steganography tool that encodes arbitrary data into chess move sequences and PGNs. (`Python`) |
 
-### About me
-* I'm Max 
-* I'm Male
-* I want to fully learn web development *never thought I'd say that* (still partially true but I still like backend more)
+### What I'm Working On
+* Expanding the **Image Codec (QDC)** pipeline to include a corners function and CLI.
+* Gradually picking up more **web development**—mainly on the **backend** side—alongside low-level work.
 
-### what I'm working on
-* Image Codec (derived from the image to equations)
-* scary school and college stuff
-
-### future project ideas (in order of priority)
-* Finish my image codec (encoding and decoding left, and some refactoring and optimizations but idk)
-* I kind of want to make an OS for a microprocessor like a scheduler, file system, drivers, etc.
-* maybe buy a domain and host a site and api because that'd be cool
-
-<!--
-**maxgamertyper/maxgamertyper** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Future Project Ideas
+1. **Microprocessor OS:** Building a small operating system from scratch (scheduler, filesystem, basic drivers).
+2. **Personal Domain & API:** Hosting a site and backend API to showcase tools and experiments.
+3. **Self-Hosted AI Website:** Host a site made in Go on my home server running a local AI to request from rather than cloud models.
