@@ -13,7 +13,7 @@ Open to **internships, entry-level roles, and interesting projects** in **comput
 | Name | About | 
 | :--- | :--- |
 | [MyBoplMods](https://github.com/maxgamertyper/MyBoplMods) | Collection of *Bopl Battle* mods with **160K+ downloads**, built with `.NET / Harmony` and reverse engineering. (`C#`) |
-| [Pyhoot](https://github.com/maxgamertyper/pyhoot) | Python library for interacting with the Kahoot! API (**30K+ downloads**). (`Python`) |
+| [Pyhoot](https://github.com/maxgamertyper/pyhoot) | Educational Python library for interacting with the Kahoot! API (**30K+ downloads**). (`Python`) |
 | [Image Codec (QDC)](https://github.com/maxgamertyper/Image-Compression-QDC) | Custom image codec that compresses images using spatial analysis (similar to RLE) (`Java`) |
 | [Sushi](https://github.com/maxgamertyper/C4GMinesCybersecurity) | Chrome extension for scanning emails for phishing indicators (built for C4G@CSMines). (`Python`, `Javascript`) |
 | [VoidBound](https://github.com/maxgamertyper/VoidBound) | Event-based C++ terminal game with custom configuration/file formats. (`C++`) |
@@ -27,3 +27,4 @@ Open to **internships, entry-level roles, and interesting projects** in **comput
 1. **Microprocessor OS:** Building a small operating system from scratch (scheduler, filesystem, basic drivers).
 2. **Personal Domain & API:** Hosting a site and backend API to showcase tools and experiments.
 3. **Self-Hosted AI Website:** Host a site made in Go on my home server running a local AI to request from rather than cloud models.
+4. **General Hardware:** Exploring FPGA development, digital logic, and hardware-software interaction.
